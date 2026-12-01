@@ -1,0 +1,40 @@
+ESECUZIONE ORDINI SU SQL SERVER
+
+1. Installare Microsoft ODBC Driver 18 for SQL Server sul computer di esecuzione.
+2. Installare la dipendenza Python:
+   python -m pip install pyodbc
+3. Modificare config.json: server, database e cartella_sql.
+   La cartella relativa è risolta rispetto al config.json.
+   Per percorsi Windows in JSON usare C:/SQL/ordini o raddoppiare i backslash.
+4. Controllare prima l'elenco (non si collega al database):
+   python esegui_ordini.py --dry-run
+5. Eseguire:
+   python esegui_ordini.py
+
+Autenticazione Windows: usa l'account che avvia Python.
+Per login SQL impostare autenticazione a "sql" e utente al login desiderato.
+La password viene letta dalla variabile SQLSERVER_PASSWORD, oppure chiesta
+senza mostrarla. Non occorre scriverla nel JSON.
+Encrypt è attivo e il certificato viene verificato. Se il server usa un certificato
+interno non attendibile, configurare la fiducia corretta oppure, solo per un server
+noto e autorizzato, impostare trust_server_certificate a true.
+
+Lo script percorre le sottocartelle e ordina i percorsi alfabeticamente.
+Esegue i file .sql degli ordini; esegui_tutti.sql viene sempre escluso.
+Usare una cartella dedicata: tutti gli altri file .sql presenti vengono eseguiti.
+I file devono essere quelli generati da genera_insert.py, senza COMMIT/ROLLBACK
+espliciti. Sono gestiti GO su una riga separata e stringhe/commenti SQL;
+le direttive SQLCMD (:r, :setvar ecc.) e GO con ripetizione vengono rifiutati.
+
+Una transazione per file: al primo errore si ferma e annulla il file corrente.
+I file precedentemente confermati restano nel database. Non esiste una ripresa
+automatica: rilanciare gli stessi file può duplicare dati. Prima di riprendere,
+spostare dalla cartella i file già eseguiti verificandoli con il database.
+In caso di interruzione di rete durante il commit verificare l'esito sul server.
+
+Opzioni:
+  python esegui_ordini.py --config altro_config.json
+  python esegui_ordini.py --cartella C:/SQL/ordini --dry-run
+
+Lo script è stato verificato per lettura, ordinamento, esclusioni e separazione
+batch; non è stato eseguito sul vostro database SQL Server.

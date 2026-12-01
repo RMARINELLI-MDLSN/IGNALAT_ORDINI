@@ -1,0 +1,98 @@
+SELECT *
+  FROM [NETPRO].[dbo].[ORDINI]
+  where  ORDINE in ('260331_Cisterna','260916_Cisterna')
+
+  SELECT *
+  FROM DBO.TASKS
+  WHERE TASK IN ('260331_Cisterna10','260916_Cisterna10')
+
+  SELECT *
+  FROM DBO.OPERAZIONI
+  WHERE   ORDINE IN ('260331_Cisterna','260916_Cisterna')
+   
+
+  SELECT *
+  FROM DBO.JOBSET
+  WHERE ORDINE IN ('260331_Cisterna','260916_Cisterna')
+
+  
+  SELECT *
+  FROM DBO.EVENTI
+   WHERE TASK IN ('260331_Cisterna10','260916_Cisterna10')
+
+   Select * from dbo.EVENTI
+   where task = 'stato' and ----ORA_EVENTO between '2026-07-22T11:29:44.000' and '2026-07-22T11:36:12.003' and oggetto = 'TERMOSIGILLATRICE176'
+	FSERIAL IN (
+					SELECT FSERIAL
+					FROM DBO.EVENTI
+					WHERE TASK IN ('260331_Cisterna10','260916_Cisterna10')
+				)
+
+
+  select *
+   FROM DBO.FPROCESSDATA
+
+   WHERE FBATCH IN ('260331_Cisterna10','260916_Cisterna10')
+
+   --ORDER BY FTIMESTAMP
+
+  
+ SELECT *
+   FROM DBO.SITUAZIONI
+
+   WHERE TASK IN ('260331_Cisterna10','260916_Cisterna10')
+    
+
+   select *
+   FROM [NETPRO].[dbo].[MOVIMENTI]
+     where ordine IN ('260331_Cisterna','260916_Cisterna')
+
+   /*
+
+   DELETE
+  FROM [NETPRO].[dbo].[ORDINI]
+  where ORDINE IN ('260922_POLI6253')
+
+   DELETE
+  FROM DBO.TASKS
+  WHERE TASK IN ('260922_POLI625310')
+
+   DELETE
+  FROM DBO.OPERAZIONI
+  WHERE   ORDINE IN ('260922_POLI6253')
+
+
+   DELETE
+  FROM DBO.JOBSET
+  WHERE ORDINE IN ('260922_POLI6253')
+
+  DELETE dbo.EVENTI
+  where task = 'stato' and ----ORA_EVENTO between '2026-07-22T11:29:44.000' and '2026-07-22T11:36:12.003' and oggetto = 'TERMOSIGILLATRICE176'
+  FSERIAL IN (
+					SELECT FSERIAL
+					FROM DBO.EVENTI
+					WHERE TASK IN ('260922_POLI625310')
+				)
+  
+   DELETE
+  FROM DBO.EVENTI
+   WHERE TASK IN ('260922_POLI625310')
+
+   DELETE
+   FROM DBO.FPROCESSDATA
+
+   WHERE FBATCH IN ('')
+
+
+   DELETE
+   FROM DBO.SITUAZIONI
+
+   WHERE TASK IN ('260922_POLI625310')
+
+
+   delete
+   FROM [NETPRO].[dbo].[MOVIMENTI]
+   where ordine IN ('260922_POLI6253')
+
+
+   */

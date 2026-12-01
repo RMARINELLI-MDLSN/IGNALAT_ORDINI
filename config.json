@@ -1,0 +1,18 @@
+{
+  "cartella_sql": "CIC_MIRP200",
+  "ricorsivo": true,
+  "escludi_file": ["esegui_tutti.sql"],
+  "encoding": "utf-8-sig",
+  "timeout_connessione": 15,
+  "timeout_query": 120,
+  "sql_server": {
+    "driver": "ODBC Driver 18 for SQL Server",
+    "server": "192.168.1.168\\SQLEXPRESS",
+    "database": "NETPRO",
+    "autenticazione": "sql",
+    "utente": "netpro",
+    "password_env": "netpro",
+    "encrypt": true,
+    "trust_server_certificate": true
+  }
+}
