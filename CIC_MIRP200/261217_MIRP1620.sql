@@ -2,7 +2,7 @@
 DECLARE @SerialiEventiMAC TABLE ([EVENTO] nvarchar(10) PRIMARY KEY, [FSERIAL] nvarchar(128));
 DECLARE @ProgressiviSituazioni TABLE ([TIPO] nvarchar(10), [ORA_INIZIO] datetime2(3), [ORA_FINE] datetime2(3), [PROGRESSIVO] bigint);
 
--- Riga sorgente 2
+-- Riga sorgente 4
 INSERT INTO [dbo].[ORDINI] (
     [ORDINE],
     [ALT_CICLO],
@@ -154,7 +154,7 @@ INSERT INTO [dbo].[ORDINI] (
     [FAVOIDRSTPRIO]
 )
 VALUES (
-    N'260902_MOZZA262',
+    N'261217_MIRP1620',
     0,
     NULL,
     NULL,
@@ -185,7 +185,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'CIC_MOZZ262',
+    N'CIC_MIRP200',
     NULL,
     NULL,
     NULL,
@@ -197,14 +197,14 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    '2026-09-02T10:32:41.000',
-    '2026-09-02T10:46:30.116',
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T10:34:42.000',
-    '2026-09-02T10:32:41.000',
-    '2026-09-02T10:32:41.000',
-    N'Burrata100 mozzaburrata',
+    '2026-12-17T12:02:19.000',
+    '2026-12-17T12:18:59.648',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T12:04:21.000',
+    '2026-12-17T12:02:19.000',
+    '2026-12-17T12:02:19.000',
+    N'Impasto per MIRP1620',
     NULL,
     NULL,
     NULL,
@@ -217,21 +217,21 @@ VALUES (
     NULL,
     N'0',
     NULL,
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T00:00:00.000',
-    '2026-09-02T00:00:00.000',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T00:00:00.000',
+    '2026-12-17T00:00:00.000',
     NULL,
     NULL,
     NULL,
     NULL,
     N'S',
-    N'2',
+    N'Imp_Burrata',
     0,
-    32,
-    32,
-    32,
-    32,
+    189,
+    189,
+    189,
+    189,
     0.00000,
     0.00000,
     0.00000,
@@ -304,7 +304,7 @@ VALUES (
     N'N'
 );
 
--- Task della riga sorgente 2
+-- Task della riga sorgente 4
 INSERT INTO [dbo].[TASKS] (
     [TASK],
     [CEFF_ESTERNO],
@@ -413,7 +413,7 @@ INSERT INTO [dbo].[TASKS] (
     [CEFF_PWR_IDLE]
 )
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     0.00000,
     0.00000,
     0.00000,
@@ -421,16 +421,16 @@ VALUES (
     0.00000,
     15.00000,
     N'N',
-    '2026-09-02T10:46:30.116',
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T10:34:42.000',
-    '2026-09-02T10:32:41.000',
+    '2026-12-17T12:18:59.648',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T12:04:21.000',
+    '2026-12-17T12:02:19.000',
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
-    N'MOZZBURR216',
+    N'MIRP1620',
+    N'MIRP1620',
     NULL,
     0.00,
     0.00,
@@ -444,10 +444,10 @@ VALUES (
     N'COM',
     0.00000,
     0.00000,
-    0.14100,
-    0.14100,
-    0.05431,
-    0.05431,
+    0.17290,
+    0.17290,
+    0.06978,
+    0.06978,
     N'WRK',
     0.00000,
     0.00000,
@@ -487,7 +487,7 @@ VALUES (
     NULL,
     NULL,
     0.00000,
-    32,
+    189,
     NULL,
     NULL,
     NULL,
@@ -520,7 +520,7 @@ VALUES (
     NULL
 );
 
--- Operazione della riga sorgente 2
+-- Operazione della riga sorgente 4
 INSERT INTO [dbo].[Operazioni] (
     [ORDINE],
     [OPERAZIONE],
@@ -683,7 +683,7 @@ INSERT INTO [dbo].[Operazioni] (
     [CODICE10]
 )
 VALUES (
-    N'260902_MOZZA262',
+    N'261217_MIRP1620',
     N'10',
     0.00000,
     NULL,
@@ -696,8 +696,8 @@ VALUES (
     0.00000,
     0.00000,
     0.00000,
-    N'CDL_1',
-    N'CDL_1',
+    N'CDL2',
+    N'CDL2',
     NULL,
     NULL,
     NULL,
@@ -707,12 +707,12 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    '2026-09-02T10:46:30.116',
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T10:34:42.000',
-    '2026-09-02T10:32:41.000',
-    '2026-09-02T10:46:30.116',
+    '2026-12-17T12:18:59.648',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T12:04:21.000',
+    '2026-12-17T12:02:19.000',
+    '2026-12-17T12:18:59.648',
     NULL,
     NULL,
     NULL,
@@ -720,13 +720,13 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    '2026-09-02T23:59:59.000',
-    '2026-09-02T23:59:59.000',
-    N'260902_MOZZA26210',
+    '2026-12-17T23:59:59.000',
+    '2026-12-17T23:59:59.000',
+    N'261217_MIRP162010',
     N'LOC',
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     0.00,
     0.00,
@@ -735,11 +735,11 @@ VALUES (
     1.00000,
     0.00000,
     NULL,
-    32,
+    189,
     NULL,
     NULL,
     NULL,
-    32,
+    189,
     NULL,
     NULL,
     0.00000,
@@ -760,10 +760,10 @@ VALUES (
     0.00000,
     0.00000,
     0.00000,
-    0.14100,
-    0.14100,
-    0.05431,
-    0.05431,
+    0.17290,
+    0.17290,
+    0.06978,
+    0.06978,
     N'WRK',
     NULL,
     NULL,
@@ -844,7 +844,7 @@ VALUES (
     NULL
 );
 
--- Jobset della riga sorgente 2
+-- Jobset della riga sorgente 4
 INSERT INTO [dbo].[jobset] (
     [TASK],
     [ORDINE],
@@ -886,8 +886,8 @@ INSERT INTO [dbo].[jobset] (
     [CEFF_PWR_IDLE]
 )
 VALUES (
-    N'260902_MOZZA26210',
-    N'260902_MOZZA262',
+    N'261217_MIRP162010',
+    N'261217_MIRP1620',
     N'10',
     0.00000,
     0.00000,
@@ -895,12 +895,12 @@ VALUES (
     0.00000,
     0.00000,
     NULL,
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     NULL,
-    32,
+    189,
     NULL,
     NULL,
-    32,
+    189,
     0.00000,
     0.00000,
     0.00000,
@@ -909,10 +909,10 @@ VALUES (
     0.00000,
     0.00000,
     0.00000,
-    0.14100,
-    0.14100,
-    0.05431,
-    0.05431,
+    0.17290,
+    0.17290,
+    0.06978,
+    0.06978,
     0.00000,
     0.00000,
     0.00000,
@@ -926,7 +926,7 @@ VALUES (
     NULL
 );
 
--- Evento OPNS MAC della riga sorgente 2
+-- Evento OPNS MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -986,11 +986,11 @@ INSERT INTO [dbo].[eventi] (
 )
 OUTPUT INSERTED.[EVENTO], INSERTED.[FSERIAL] INTO @SerialiEventiMAC ([EVENTO], [FSERIAL])
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'OPNS',
-    '2026-09-02T10:34:42.000',
+    '2026-12-17T12:04:21.000',
     NULL,
     NULL,
     NULL,
@@ -1017,7 +1017,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     0.00000,
     0.00000,
@@ -1043,7 +1043,7 @@ VALUES (
     NULL
 );
 
--- Evento OPNS OPE della riga sorgente 2
+-- Evento OPNS OPE della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -1102,11 +1102,11 @@ INSERT INTO [dbo].[eventi] (
     [PWR_SETUP]
 )
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'OPE',
     N'Operatore_Rep1',
     N'OPNS',
-    '2026-09-02T10:34:42.000',
+    '2026-12-17T12:04:21.000',
     NULL,
     NULL,
     NULL,
@@ -1133,7 +1133,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     0.00000,
     0.00000,
@@ -1159,7 +1159,7 @@ VALUES (
     NULL
 );
 
--- Evento CLSS MAC della riga sorgente 2
+-- Evento CLSS MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -1219,11 +1219,11 @@ INSERT INTO [dbo].[eventi] (
 )
 OUTPUT INSERTED.[EVENTO], INSERTED.[FSERIAL] INTO @SerialiEventiMAC ([EVENTO], [FSERIAL])
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'CLSS',
-    '2026-09-02T10:37:57.516',
+    '2026-12-17T12:08:32.208',
     NULL,
     NULL,
     NULL,
@@ -1250,7 +1250,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     NULL,
     0.00000,
@@ -1276,7 +1276,7 @@ VALUES (
     NULL
 );
 
--- Evento CLSS OPE della riga sorgente 2
+-- Evento CLSS OPE della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -1335,11 +1335,11 @@ INSERT INTO [dbo].[eventi] (
     [PWR_SETUP]
 )
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'OPE',
     N'Operatore_Rep1',
     N'CLSS',
-    '2026-09-02T10:37:57.516',
+    '2026-12-17T12:08:32.208',
     NULL,
     NULL,
     NULL,
@@ -1366,7 +1366,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     NULL,
     0.00000,
@@ -1392,7 +1392,7 @@ VALUES (
     NULL
 );
 
--- Evento OPN MAC della riga sorgente 2
+-- Evento OPN MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -1452,11 +1452,11 @@ INSERT INTO [dbo].[eventi] (
 )
 OUTPUT INSERTED.[EVENTO], INSERTED.[FSERIAL] INTO @SerialiEventiMAC ([EVENTO], [FSERIAL])
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'OPN',
-    '2026-09-02T10:38:02.516',
+    '2026-12-17T12:08:37.208',
     NULL,
     NULL,
     NULL,
@@ -1483,7 +1483,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     0.00000,
     0.00000,
@@ -1509,7 +1509,7 @@ VALUES (
     NULL
 );
 
--- Evento OPN OPE della riga sorgente 2
+-- Evento OPN OPE della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -1568,11 +1568,11 @@ INSERT INTO [dbo].[eventi] (
     [PWR_SETUP]
 )
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'OPE',
     N'Operatore_Rep1',
     N'OPN',
-    '2026-09-02T10:38:02.516',
+    '2026-12-17T12:08:37.208',
     NULL,
     NULL,
     NULL,
@@ -1599,7 +1599,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     0.00000,
     0.00000,
@@ -1625,7 +1625,7 @@ VALUES (
     NULL
 );
 
--- Evento UPD MAC della riga sorgente 2
+-- Evento UPD MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -1685,11 +1685,11 @@ INSERT INTO [dbo].[eventi] (
 )
 OUTPUT INSERTED.[EVENTO], INSERTED.[FSERIAL] INTO @SerialiEventiMAC ([EVENTO], [FSERIAL])
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'UPD',
-    '2026-09-02T10:46:24.116',
+    '2026-12-17T12:18:53.648',
     NULL,
     NULL,
     NULL,
@@ -1716,11 +1716,11 @@ VALUES (
     NULL,
     NULL,
     N'0',
-    N'MOZZBURR216',
-    N'2',
+    N'MIRP1620',
+    N'Imp_Burrata',
     NULL,
-    32,
-    32,
+    189,
+    189,
     0.00000,
     NULL,
     NULL,
@@ -1742,7 +1742,7 @@ VALUES (
     NULL
 );
 
--- Evento UPD OPE della riga sorgente 2
+-- Evento UPD OPE della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -1801,11 +1801,11 @@ INSERT INTO [dbo].[eventi] (
     [PWR_SETUP]
 )
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'OPE',
     N'Operatore_Rep1',
     N'UPD',
-    '2026-09-02T10:46:24.116',
+    '2026-12-17T12:18:53.648',
     NULL,
     NULL,
     NULL,
@@ -1832,11 +1832,11 @@ VALUES (
     NULL,
     NULL,
     N'0',
-    N'MOZZBURR216',
-    N'2',
+    N'MIRP1620',
+    N'Imp_Burrata',
     NULL,
-    32,
-    32,
+    189,
+    189,
     0.00000,
     NULL,
     NULL,
@@ -1858,7 +1858,7 @@ VALUES (
     NULL
 );
 
--- Evento CLS MAC della riga sorgente 2
+-- Evento CLS MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -1918,11 +1918,11 @@ INSERT INTO [dbo].[eventi] (
 )
 OUTPUT INSERTED.[EVENTO], INSERTED.[FSERIAL] INTO @SerialiEventiMAC ([EVENTO], [FSERIAL])
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'CLS',
-    '2026-09-02T10:46:30.116',
+    '2026-12-17T12:18:59.648',
     NULL,
     NULL,
     NULL,
@@ -1949,8 +1949,8 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
-    N'2',
+    N'MIRP1620',
+    N'Imp_Burrata',
     NULL,
     0.00000,
     0.00000,
@@ -1975,7 +1975,7 @@ VALUES (
     NULL
 );
 
--- Evento CLS OPE della riga sorgente 2
+-- Evento CLS OPE della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -2034,11 +2034,11 @@ INSERT INTO [dbo].[eventi] (
     [PWR_SETUP]
 )
 VALUES (
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'OPE',
     N'Operatore_Rep1',
     N'CLS',
-    '2026-09-02T10:46:30.116',
+    '2026-12-17T12:18:59.648',
     NULL,
     NULL,
     NULL,
@@ -2065,8 +2065,8 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
-    N'2',
+    N'MIRP1620',
+    N'Imp_Burrata',
     NULL,
     0.00000,
     0.00000,
@@ -2091,7 +2091,7 @@ VALUES (
     NULL
 );
 
--- Evento WSET MAC della riga sorgente 2
+-- Evento WSET MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -2152,9 +2152,9 @@ INSERT INTO [dbo].[eventi] (
 VALUES (
     N'stato',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'WSET',
-    '2026-09-02T10:34:42.000',
+    '2026-12-17T12:04:21.000',
     NULL,
     NULL,
     NULL,
@@ -2181,7 +2181,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     NULL,
     0.00000,
@@ -2207,7 +2207,7 @@ VALUES (
     NULL
 );
 
--- Evento SET MAC della riga sorgente 2
+-- Evento SET MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -2268,9 +2268,9 @@ INSERT INTO [dbo].[eventi] (
 VALUES (
     N'stato',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'SET',
-    '2026-09-02T10:37:57.516',
+    '2026-12-17T12:08:32.208',
     NULL,
     NULL,
     NULL,
@@ -2297,7 +2297,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     NULL,
     0.00000,
@@ -2323,7 +2323,7 @@ VALUES (
     NULL
 );
 
--- Evento WORK MAC della riga sorgente 2
+-- Evento WORK MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -2384,9 +2384,9 @@ INSERT INTO [dbo].[eventi] (
 VALUES (
     N'stato',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'WORK',
-    '2026-09-02T10:38:02.516',
+    '2026-12-17T12:08:37.208',
     NULL,
     NULL,
     NULL,
@@ -2413,7 +2413,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     NULL,
     0.00000,
@@ -2439,7 +2439,7 @@ VALUES (
     NULL
 );
 
--- Evento IDLE MAC della riga sorgente 2
+-- Evento IDLE MAC della riga sorgente 4
 INSERT INTO [dbo].[eventi] (
     [TASK],
     [TIPO_OGGETTO],
@@ -2500,9 +2500,9 @@ INSERT INTO [dbo].[eventi] (
 VALUES (
     N'stato',
     N'MAC',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'IDLE',
-    '2026-09-02T10:46:30.116',
+    '2026-12-17T12:18:59.648',
     NULL,
     NULL,
     NULL,
@@ -2529,7 +2529,7 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     NULL,
     NULL,
     NULL,
@@ -2555,7 +2555,7 @@ VALUES (
     NULL
 );
 
--- Situazione 1 MAC della riga sorgente 2
+-- Situazione 1 MAC della riga sorgente 4
 INSERT INTO [dbo].[SITUAZIONI] (
     [OGGETTO],
     [TIPO_OGGETTO],
@@ -2610,12 +2610,12 @@ INSERT INTO [dbo].[SITUAZIONI] (
     [FSKILL],
     [FENDCAUSE]
 )
-OUTPUT INSERTED.[TIPO], CAST('2026-09-02T10:34:42.000' AS datetime2(3)), CAST('2026-09-02T10:37:57.516' AS datetime2(3)), INSERTED.[PROGRESSIVO] INTO @ProgressiviSituazioni ([TIPO], [ORA_INIZIO], [ORA_FINE], [PROGRESSIVO])
+OUTPUT INSERTED.[TIPO], CAST('2026-12-17T12:04:21.000' AS datetime2(3)), CAST('2026-12-17T12:08:32.208' AS datetime2(3)), INSERTED.[PROGRESSIVO] INTO @ProgressiviSituazioni ([TIPO], [ORA_INIZIO], [ORA_FINE], [PROGRESSIVO])
 VALUES (
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'MAC',
-    '2026-09-02T00:00:00.000',
-    (SELECT COALESCE(MAX(CONVERT(bigint, [PROGRESSIVO])), 0) + 1 FROM [dbo].[SITUAZIONI] WITH (TABLOCKX, HOLDLOCK) WHERE [DATA] = '2026-09-02T00:00:00.000' AND (([OGGETTO] = N'MOZZBURR216' AND [TIPO_OGGETTO] = N'MAC') OR ([OGGETTO] = N'Operatore_Rep1' AND [TIPO_OGGETTO] = N'OPE'))),
+    '2026-12-17T00:00:00.000',
+    (SELECT COALESCE(MAX(CONVERT(bigint, [PROGRESSIVO])), 0) + 1 FROM [dbo].[SITUAZIONI] WITH (TABLOCKX, HOLDLOCK) WHERE [DATA] = '2026-12-17T00:00:00.000' AND (([OGGETTO] = N'MIRP1620' AND [TIPO_OGGETTO] = N'MAC') OR ([OGGETTO] = N'Operatore_Rep1' AND [TIPO_OGGETTO] = N'OPE'))),
     NULL,
     NULL,
     N'IgnalatSrl',
@@ -2623,8 +2623,8 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    '2026-09-05T01:00:00.000',
-    N'260902_MOZZA26210',
+    '2026-12-20T01:00:00.000',
+    N'261217_MIRP162010',
     NULL,
     NULL,
     NULL,
@@ -2639,15 +2639,15 @@ VALUES (
     0.00000,
     0.00000,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'Operatore_Rep1',
-    '2026-09-02T10:37:57.516',
-    '2026-09-02T10:34:42.000',
-    N'2',
+    '2026-12-17T12:08:32.208',
+    '2026-12-17T12:04:21.000',
+    N'Imp_Burrata',
     0.00000,
     0.00000,
     0.00000,
-    32,
+    189,
     0.00000,
     0.00000,
     NULL,
@@ -2655,10 +2655,10 @@ VALUES (
     0.00000,
     0.00000,
     0.00000,
-    0.05431,
+    0.06978,
     0.00000,
     NULL,
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'WSET',
     NULL,
     N'0',
@@ -2666,7 +2666,7 @@ VALUES (
     NULL
 );
 
--- Situazione 2 MAC della riga sorgente 2
+-- Situazione 2 MAC della riga sorgente 4
 INSERT INTO [dbo].[SITUAZIONI] (
     [OGGETTO],
     [TIPO_OGGETTO],
@@ -2721,12 +2721,12 @@ INSERT INTO [dbo].[SITUAZIONI] (
     [FSKILL],
     [FENDCAUSE]
 )
-OUTPUT INSERTED.[TIPO], CAST('2026-09-02T10:38:02.516' AS datetime2(3)), CAST('2026-09-02T10:46:24.116' AS datetime2(3)), INSERTED.[PROGRESSIVO] INTO @ProgressiviSituazioni ([TIPO], [ORA_INIZIO], [ORA_FINE], [PROGRESSIVO])
+OUTPUT INSERTED.[TIPO], CAST('2026-12-17T12:08:37.208' AS datetime2(3)), CAST('2026-12-17T12:18:53.648' AS datetime2(3)), INSERTED.[PROGRESSIVO] INTO @ProgressiviSituazioni ([TIPO], [ORA_INIZIO], [ORA_FINE], [PROGRESSIVO])
 VALUES (
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'MAC',
-    '2026-09-02T00:00:00.000',
-    (SELECT COALESCE(MAX(CONVERT(bigint, [PROGRESSIVO])), 0) + 1 FROM [dbo].[SITUAZIONI] WITH (TABLOCKX, HOLDLOCK) WHERE [DATA] = '2026-09-02T00:00:00.000' AND (([OGGETTO] = N'MOZZBURR216' AND [TIPO_OGGETTO] = N'MAC') OR ([OGGETTO] = N'Operatore_Rep1' AND [TIPO_OGGETTO] = N'OPE'))),
+    '2026-12-17T00:00:00.000',
+    (SELECT COALESCE(MAX(CONVERT(bigint, [PROGRESSIVO])), 0) + 1 FROM [dbo].[SITUAZIONI] WITH (TABLOCKX, HOLDLOCK) WHERE [DATA] = '2026-12-17T00:00:00.000' AND (([OGGETTO] = N'MIRP1620' AND [TIPO_OGGETTO] = N'MAC') OR ([OGGETTO] = N'Operatore_Rep1' AND [TIPO_OGGETTO] = N'OPE'))),
     NULL,
     NULL,
     N'IgnalatSrl',
@@ -2734,8 +2734,8 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    '2026-09-05T01:00:00.000',
-    N'260902_MOZZA26210',
+    '2026-12-20T01:00:00.000',
+    N'261217_MIRP162010',
     NULL,
     NULL,
     NULL,
@@ -2747,29 +2747,29 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    0.13933,
+    0.17123,
     0.00000,
     N'0',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'Operatore_Rep1',
-    '2026-09-02T10:46:24.116',
-    '2026-09-02T10:38:02.516',
-    N'2',
+    '2026-12-17T12:18:53.648',
+    '2026-12-17T12:08:37.208',
+    N'Imp_Burrata',
     0.00000,
-    32,
-    32,
-    32,
-    0.00000,
-    0.00000,
-    NULL,
-    0.00000,
-    0.00000,
-    0.00000,
-    0.00000,
+    189,
+    189,
+    189,
     0.00000,
     0.00000,
     NULL,
-    N'260902_MOZZA26210',
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    NULL,
+    N'261217_MIRP162010',
     N'WORK',
     NULL,
     N'0',
@@ -2777,7 +2777,7 @@ VALUES (
     NULL
 );
 
--- Situazione 3 MAC della riga sorgente 2
+-- Situazione 3 MAC della riga sorgente 4
 INSERT INTO [dbo].[SITUAZIONI] (
     [OGGETTO],
     [TIPO_OGGETTO],
@@ -2832,12 +2832,12 @@ INSERT INTO [dbo].[SITUAZIONI] (
     [FSKILL],
     [FENDCAUSE]
 )
-OUTPUT INSERTED.[TIPO], CAST('2026-09-02T10:46:24.116' AS datetime2(3)), CAST('2026-09-02T10:46:30.116' AS datetime2(3)), INSERTED.[PROGRESSIVO] INTO @ProgressiviSituazioni ([TIPO], [ORA_INIZIO], [ORA_FINE], [PROGRESSIVO])
+OUTPUT INSERTED.[TIPO], CAST('2026-12-17T12:18:53.648' AS datetime2(3)), CAST('2026-12-17T12:18:59.648' AS datetime2(3)), INSERTED.[PROGRESSIVO] INTO @ProgressiviSituazioni ([TIPO], [ORA_INIZIO], [ORA_FINE], [PROGRESSIVO])
 VALUES (
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'MAC',
-    '2026-09-02T00:00:00.000',
-    (SELECT COALESCE(MAX(CONVERT(bigint, [PROGRESSIVO])), 0) + 1 FROM [dbo].[SITUAZIONI] WITH (TABLOCKX, HOLDLOCK) WHERE [DATA] = '2026-09-02T00:00:00.000' AND (([OGGETTO] = N'MOZZBURR216' AND [TIPO_OGGETTO] = N'MAC') OR ([OGGETTO] = N'Operatore_Rep1' AND [TIPO_OGGETTO] = N'OPE'))),
+    '2026-12-17T00:00:00.000',
+    (SELECT COALESCE(MAX(CONVERT(bigint, [PROGRESSIVO])), 0) + 1 FROM [dbo].[SITUAZIONI] WITH (TABLOCKX, HOLDLOCK) WHERE [DATA] = '2026-12-17T00:00:00.000' AND (([OGGETTO] = N'MIRP1620' AND [TIPO_OGGETTO] = N'MAC') OR ([OGGETTO] = N'Operatore_Rep1' AND [TIPO_OGGETTO] = N'OPE'))),
     NULL,
     NULL,
     N'IgnalatSrl',
@@ -2845,8 +2845,8 @@ VALUES (
     N'O',
     NULL,
     NULL,
-    '2026-09-05T01:00:00.000',
-    N'260902_MOZZA26210',
+    '2026-12-20T01:00:00.000',
+    N'261217_MIRP162010',
     NULL,
     NULL,
     NULL,
@@ -2861,26 +2861,26 @@ VALUES (
     0.00167,
     0.00000,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'Operatore_Rep1',
-    '2026-09-02T10:46:30.116',
-    '2026-09-02T10:46:24.116',
-    N'2',
+    '2026-12-17T12:18:59.648',
+    '2026-12-17T12:18:53.648',
+    N'Imp_Burrata',
     0.00000,
     0.00000,
     0.00000,
-    32,
-    0.00000,
-    0.00000,
-    NULL,
-    0.00000,
-    0.00000,
-    0.00000,
-    0.00000,
+    189,
     0.00000,
     0.00000,
     NULL,
-    N'260902_MOZZA26210',
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    NULL,
+    N'261217_MIRP162010',
     N'WORK',
     NULL,
     N'0',
@@ -2888,7 +2888,7 @@ VALUES (
     NULL
 );
 
--- Situazione 1 OPE della riga sorgente 2
+-- Situazione 1 OPE della riga sorgente 4
 INSERT INTO [dbo].[SITUAZIONI] (
     [OGGETTO],
     [TIPO_OGGETTO],
@@ -2946,8 +2946,8 @@ INSERT INTO [dbo].[SITUAZIONI] (
 VALUES (
     N'Operatore_Rep1',
     N'OPE',
-    '2026-09-02T00:00:00.000',
-    (SELECT [PROGRESSIVO] FROM @ProgressiviSituazioni WHERE [TIPO] = N'WSET' AND [ORA_INIZIO] = '2026-09-02T10:34:42.000' AND [ORA_FINE] = '2026-09-02T10:37:57.516'),
+    '2026-12-17T00:00:00.000',
+    (SELECT [PROGRESSIVO] FROM @ProgressiviSituazioni WHERE [TIPO] = N'WSET' AND [ORA_INIZIO] = '2026-12-17T12:04:21.000' AND [ORA_FINE] = '2026-12-17T12:08:32.208'),
     NULL,
     NULL,
     N'IgnalatSrl',
@@ -2955,8 +2955,8 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    '2026-09-05T01:00:00.000',
-    N'260902_MOZZA26210',
+    '2026-12-20T01:00:00.000',
+    N'261217_MIRP162010',
     NULL,
     NULL,
     NULL,
@@ -2971,15 +2971,15 @@ VALUES (
     0.00000,
     0.00000,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'Operatore_Rep1',
-    '2026-09-02T10:37:57.516',
-    '2026-09-02T10:34:42.000',
-    N'2',
+    '2026-12-17T12:08:32.208',
+    '2026-12-17T12:04:21.000',
+    N'Imp_Burrata',
     0.00000,
     0.00000,
     0.00000,
-    32,
+    189,
     0.00000,
     0.00000,
     NULL,
@@ -2987,10 +2987,10 @@ VALUES (
     0.00000,
     0.00000,
     0.00000,
-    0.05431,
+    0.06978,
     0.00000,
     NULL,
-    N'260902_MOZZA26210',
+    N'261217_MIRP162010',
     N'WSET',
     NULL,
     N'0',
@@ -2998,7 +2998,7 @@ VALUES (
     NULL
 );
 
--- Situazione 2 OPE della riga sorgente 2
+-- Situazione 2 OPE della riga sorgente 4
 INSERT INTO [dbo].[SITUAZIONI] (
     [OGGETTO],
     [TIPO_OGGETTO],
@@ -3056,8 +3056,8 @@ INSERT INTO [dbo].[SITUAZIONI] (
 VALUES (
     N'Operatore_Rep1',
     N'OPE',
-    '2026-09-02T00:00:00.000',
-    (SELECT [PROGRESSIVO] FROM @ProgressiviSituazioni WHERE [TIPO] = N'WORK' AND [ORA_INIZIO] = '2026-09-02T10:38:02.516' AND [ORA_FINE] = '2026-09-02T10:46:24.116'),
+    '2026-12-17T00:00:00.000',
+    (SELECT [PROGRESSIVO] FROM @ProgressiviSituazioni WHERE [TIPO] = N'WORK' AND [ORA_INIZIO] = '2026-12-17T12:08:37.208' AND [ORA_FINE] = '2026-12-17T12:18:53.648'),
     NULL,
     NULL,
     N'IgnalatSrl',
@@ -3065,8 +3065,8 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    '2026-09-05T01:00:00.000',
-    N'260902_MOZZA26210',
+    '2026-12-20T01:00:00.000',
+    N'261217_MIRP162010',
     NULL,
     NULL,
     NULL,
@@ -3078,29 +3078,29 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    0.13933,
+    0.17123,
     0.00000,
     N'0',
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'Operatore_Rep1',
-    '2026-09-02T10:46:24.116',
-    '2026-09-02T10:38:02.516',
-    N'2',
+    '2026-12-17T12:18:53.648',
+    '2026-12-17T12:08:37.208',
+    N'Imp_Burrata',
     0.00000,
-    32,
-    32,
-    32,
-    0.00000,
-    0.00000,
-    NULL,
-    0.00000,
-    0.00000,
-    0.00000,
-    0.00000,
+    189,
+    189,
+    189,
     0.00000,
     0.00000,
     NULL,
-    N'260902_MOZZA26210',
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    NULL,
+    N'261217_MIRP162010',
     N'WORK',
     NULL,
     N'0',
@@ -3108,7 +3108,7 @@ VALUES (
     NULL
 );
 
--- Situazione 3 OPE della riga sorgente 2
+-- Situazione 3 OPE della riga sorgente 4
 INSERT INTO [dbo].[SITUAZIONI] (
     [OGGETTO],
     [TIPO_OGGETTO],
@@ -3166,8 +3166,8 @@ INSERT INTO [dbo].[SITUAZIONI] (
 VALUES (
     N'Operatore_Rep1',
     N'OPE',
-    '2026-09-02T00:00:00.000',
-    (SELECT [PROGRESSIVO] FROM @ProgressiviSituazioni WHERE [TIPO] = N'WORK' AND [ORA_INIZIO] = '2026-09-02T10:46:24.116' AND [ORA_FINE] = '2026-09-02T10:46:30.116'),
+    '2026-12-17T00:00:00.000',
+    (SELECT [PROGRESSIVO] FROM @ProgressiviSituazioni WHERE [TIPO] = N'WORK' AND [ORA_INIZIO] = '2026-12-17T12:18:53.648' AND [ORA_FINE] = '2026-12-17T12:18:59.648'),
     NULL,
     NULL,
     N'IgnalatSrl',
@@ -3175,8 +3175,8 @@ VALUES (
     NULL,
     NULL,
     NULL,
-    '2026-09-05T01:00:00.000',
-    N'260902_MOZZA26210',
+    '2026-12-20T01:00:00.000',
+    N'261217_MIRP162010',
     NULL,
     NULL,
     NULL,
@@ -3191,26 +3191,26 @@ VALUES (
     0.00167,
     0.00000,
     NULL,
-    N'MOZZBURR216',
+    N'MIRP1620',
     N'Operatore_Rep1',
-    '2026-09-02T10:46:30.116',
-    '2026-09-02T10:46:24.116',
-    N'2',
+    '2026-12-17T12:18:59.648',
+    '2026-12-17T12:18:53.648',
+    N'Imp_Burrata',
     0.00000,
     0.00000,
     0.00000,
-    32,
-    0.00000,
-    0.00000,
-    NULL,
-    0.00000,
-    0.00000,
-    0.00000,
-    0.00000,
+    189,
     0.00000,
     0.00000,
     NULL,
-    N'260902_MOZZA26210',
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    0.00000,
+    NULL,
+    N'261217_MIRP162010',
     N'WORK',
     NULL,
     N'0',
@@ -3218,7 +3218,7 @@ VALUES (
     NULL
 );
 
--- Movimento della riga sorgente 2
+-- Movimento della riga sorgente 4
 INSERT INTO [dbo].[MOVIMENTI] (
     [DATA],
     [PART_NUMBER],
@@ -3291,14 +3291,14 @@ INSERT INTO [dbo].[MOVIMENTI] (
     [FINFO20]
 )
 VALUES (
-    '2026-09-02T10:46:24.116',
-    N'2',
+    '2026-12-17T12:18:53.648',
+    N'Imp_Burrata',
     N'0',
     N'0',
     0,
     N'PRD',
     NULL,
-    '2026-09-02T10:46:24.116',
+    '2026-12-17T12:18:53.648',
     NULL,
     NULL,
     NULL,
@@ -3307,12 +3307,12 @@ VALUES (
     NULL,
     NULL,
     N'10',
-    N'260902_MOZZA262',
+    N'261217_MIRP1620',
     NULL,
     NULL,
     NULL,
     NULL,
-    32,
+    189,
     NULL,
     NULL,
     NULL,
